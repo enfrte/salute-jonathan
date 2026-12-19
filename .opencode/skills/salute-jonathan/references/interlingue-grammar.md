@@ -14,7 +14,7 @@ Interlingue does not have grammatical gender. The plural of a noun is formed by 
 
 ## Adjectives
 
-*No content in the source.*
+Adjectives in Occidental do not decline for gender, number or case.
 
 ## Pronouns
 
@@ -169,17 +169,523 @@ Though seemingly favourable to the Romance language family, de Wahl did not see 
 
 ## Prepositions
 
-*No content in the source.*
+Prepositions express relationships between words, particularly relationships of:
+
+- Location and position.
+- Direction and movement.
+- Time.
+- Origin and possession.
+- Cause and purpose.
+- Association.
+
+In Occidental, prepositions are used both as independent words and as components in compound words.
+
+
+Important prepositions and their usage
+
+A — To
+
+Indicates direction, destination or the recipient of something.
+
+- `Il dat li flores a su amata.` — He gave the flowers to his girlfriend.
+- `Yo viagea a Berlin.` — I travel to Berlin.
+
+### Ante and Avan — Before
+
+These two prepositions have different meanings.
+
+- `ante` refers to both time and physical position.
+- `avan` refers only to physical position.
+
+Examples:
+
+- `Ante Cristo` — Before Christ.
+- `Avan li dom` — In front of the house.
+
+### Caus — Because of
+
+Introduces the reason for something. The reason follows directly after `caus`.
+
+Examples:
+
+- `Caus vor intervention` — Because of your intervention.
+- `Caus li politic evenimentes` — Because of the political events.
+
+`Caus` is an abbreviation of the longer expression `in cause de`.
+
+### Con — With
+
+Expresses association or accompaniment.
+
+Examples:
+
+- `Li filio ea con su patre.` — The son goes with his father.
+- `Ella stat con lácrimes in li ocules.` — She stood with tears in her eyes.
+
+### De — Of / From / By
+
+`De` has a wide range of uses. It can express possession, origin, authorship, material and the agent of a passive construction.
+
+Examples:
+
+- `Li dom de mi patre` — My father's house.
+- `Li dramas de Schiller` — Schiller's dramas.
+- `Ti libre es scrit de un fémina` — This book is written by a woman.
+- `Un senior de Berlin` — A gentleman from Berlin.
+- `Un vase de aure` — A vase of gold.
+
+The course notes that other prepositions can sometimes be used instead of `de`.
+
+### Desde — Since / For
+
+Expresses a period of time.
+
+Example:
+
+- `Desde du annus` — For two years.
+
+### Ex — Out of / From
+
+Indicates movement from inside something or origin.
+
+Examples:
+
+- `Il venit ex su chambre` — He came out of his room.
+- `Yo trinca ex li glass.` — I drink out of the glass.
+- `Traductet ex german in Occidental.` — Translated from German into Occidental.
+
+### Per — By / Through / With
+
+Expresses the means or method by which something happens. It can also identify the agent in passive constructions.
+
+Examples:
+
+- `Il defendet se per un gladie` — He defended himself with a sword.
+- `Il salvat se per svimmar` — He saved himself by swimming.
+- `Li moné ha esset furtet per un ínconosset hom` — The money has been stolen by an unknown person.
+
+### Por — For
+
+Expresses purpose or intended benefit.
+
+Examples:
+
+- `Un libre por omnes e por nequi` — A book for all and for nobody.
+- `On manja por viver, on ne vive por manjar` — You eat to live, you don't live to eat.
+
+### Pri — Regarding / About
+
+Introduces the subject being discussed.
+
+Example:
+
+- `Noi parlat pri politica` — We talked about politics.
+
+### Pro — Due to
+
+Expresses a reason or cause.
+
+Example:
+
+- `Yo mersía pro Vor auxilie` — I thank you for your help.
+
+### Til — Until
+
+Expresses an endpoint in time or space.
+
+Examples:
+
+- `Yo laborat til decidu horas.` — I worked until twelve o'clock.
+- `Til li extrem fine del munde` — Until the very end of the world.
+
+### Tra — Through
+
+Indicates movement through a space or opening.
+
+Example:
+
+- `Yo videt le tra li fenestre` — I saw him through the window.
+
+### Trans — Across
+
+Indicates movement from one side to another.
+
+Example:
+
+- `Lindberg volat trans li Atlantic Ocean` — Lindbergh flew across the Atlantic Ocean.
+
+### Vers — Towards
+
+Indicates direction.
+
+Example:
+
+- `Li avie volat vers li sole` — The bird flew towards the sun.
+
+## Prepositions and word formation
+
+Prepositions can also be used as components of compound words.
+
+Examples from the course:
+
+| Occidental | Components | English |
+|---|---|---|
+| aportar | a + portar | to bring |
+| antediluvian | ante + diluvie | antediluvian |
+| avanposto | avan + posto | outpost |
+| circumstantie | circum + stantie | circumstance |
+| constellation | con + stelle | constellation |
+| contravention | contra + vention | contravention |
+| deportar | de + portar | deport |
+| exportar | ex + portar | export |
+| extraordinari | extra + ordinari | extraordinary |
+| subordination | sub + ordinar | subordination |
+| traducter | tra + ducter | to translate |
+| transatlantic | trans + Atlantic | transatlantic |
+| vice-presidente | vice + presidente | vice-president |
+
+This is an important aspect of Occidental vocabulary: recognising prepositions makes it easier to understand the construction and meaning of compound words.
+
+## Contractions with the definite article
+
+Lesson 1 introduces two important contractions:
+
+| Construction | Contracted form | English |
+|---|---|---|
+| a + li | al | to the |
+| de + li | del | of the |
+
+Examples:
+
+- `al congress` — to the congress.
+- `del congress` — of the congress.
 
 ## Conjunctions
 
-*No content in the source.*
+
+
+Conjunctions connect words, phrases and clauses.
+
+They express relationships such as:
+
+- Addition.
+- Alternatives.
+- Opposition.
+- Explanation.
+- Consequence.
+- Condition.
+- Comparison.
+
+## Coordinating conjunctions
+
+Coordinating conjunctions connect elements of equal grammatical importance.
+
+| Occidental | English |
+|---|---|
+| e | and |
+| e ... e | both ... and |
+| o | or |
+| o ... o | either ... or |
+| ni | not (stronger than ne) |
+| ni ... ni | neither ... nor |
+| sive ... sive | either ... or |
+| ma | but |
+| nam | for, because |
+| támen | however |
+| ergo | therefore |
+| dunc | therefore, thus |
+| do | therefore, thus |
+| plu ... plu | the more ... the |
+| nu! | well! |
+| vi | behold, here are |
+| nu ... nu | first ... now the other |
+
+### E — And
+
+Connects words or clauses.
+
+Example:
+
+`Noi have un grand international congress in li cité.`
+
+We have a large international congress in the city.
+
+### O — Or
+
+Expresses an alternative.
+
+Example:
+
+`Café o té.`
+
+Coffee or tea.
+
+### Ma — But
+
+Expresses contrast between two statements.
+
+Example:
+
+`Li humore es un del elementes del genie, ma, si it dómina, solmen un surrogat de it.`
+
+Humour is one of the elements of genius, but if it dominates, only a substitute for it.
+
+### Nam — For / Because
+
+Introduces an explanation or reason.
+
+Example:
+
+`Patre, qui nu posse esser sin macules, nam mem li sole have macules.`
+
+Father, who can now be without spots, because even the sun has spots.
+
+### Ergo — Therefore
+
+Expresses a consequence or conclusion.
+
+`ergo`, `dunc` and `do` are conjunctions meaning therefore or thus.
+
+### Plu ... Plu — The More ... The
+
+Expresses a proportional relationship.
+
+Example:
+
+`Plu vu studia, plu vu trova, que vu save necos.`
+
+The more you study, the more you find that you know nothing.
+
+## Subordinate conjunctions
+
+Subordinate conjunctions introduce dependent clauses.
+
+| Occidental | English |
+|---|---|
+| que | that |
+| si | if |
+| quam | as, like |
+| esque | whether, if |
+| ca | whether, if |
+| quasi | as if |
+| benque | though, although |
+| etsi | albeit, although |
+
+### Que — That
+
+Introduces a subordinate clause.
+
+Example:
+
+`Yo di que yo va venir.`
+
+`Il di que il ama.`
+
+He says that he loves.
+
+### Si — If
+
+Introduces a condition.
+
+Example:
+
+`Si yo va venir a Laconia, yo va extinter omnicos e omnihom per foy e gladie.`
+
+If I come to Laconia, I will extinguish everything and everyone with fire and sword.
+
+### Quam — As / Like
+
+Expresses similarity or comparison.
+
+Examples:
+
+- `Un bon comedie es plu durabil quam un systema de filosofie.` — A good comedy is more durable than a system of philosophy.
+- `Parlar es plu facil quam far.` — Speaking is easier than doing.
+
+### Esque / Ca — Whether / If
+
+Used to introduce an indirect question.
+
+Example:
+
+`Esque Vu ne vole haver it?`
+
+Would you not like to have it?
+
+### Quasi — As If
+
+Expresses an appearance or comparison.
+
+Example:
+
+`Li homan pensa fa quasi un sorte de guerre de position contra li eterni problemas.`
+
+Human thought seems to make something like a sort of positional war against eternal problems.
+
+### Benque — Though / Although
+
+Introduces a concession.
+
+### Etsi — Albeit / Although
+
+Another conjunction expressing concession.
+
+## Compound conjunctions
+
+The PDF explains that `quam` and `que` can combine with other words to create additional conjunctions.
+
+| Occidental | English |
+|---|---|
+| sam quam | same as |
+| anteque (ante que) | before |
+| posque (pos que) | after |
+| proque (pro que) | because |
+| porque (por que) | in order that |
+| perque (per que) | in that, because of |
+
+### The importance of que
+
+The important distinction between expressions with and without `que`.
+
+When `que` is included, the parts before and after it can stand on their own as clauses.
+
+Compare the following examples.
+
+**Without que:**
+
+`Il venit ante quin annus.`
+
+He came five years ago.
+
+**With que:**
+
+`Il venit ante que il hat trovat it.`
+
+He came before he had found it.
+
+Another comparison:
+
+**Without que:**
+
+`Il laborat pro manca de moné.`
+
+He worked due to lack of money.
+
+**With que:**
+
+`Il laborat pro que il mancat moné.`
+
+He worked because he lacked money.
+
+This is an important distinction between prepositions and conjunctions.
+
+A preposition connects to a noun or phrase, whereas a conjunction can introduce a complete clause.
+
 
 ## Interjections
 
-*No content in the source.*
+Interjections are flexible exclamations — you can borrow internationally recognizable ones from national languages or turn other parts of speech into interjections
 
-## Word formation
+
+# Superlatives and Comparatives (Comparative forms)
+
+## Degrees of comparison
+
+There are three basic degrees:
+
+1. Positive: the basic adjective.
+2. Comparative: more or less of a quality.
+3. Superlative: the most or least of a quality.
+
+## Regular comparative and superlative forms
+
+use prefixes placed before the adjective.
+
+| Degree | Construction | Meaning |
+|---|---|---|
+| Positive | adjective | beautiful |
+| Comparative | plu + adjective | more beautiful |
+| Superlative | max + adjective | most beautiful |
+| Lesser comparative | min + adjective | less beautiful |
+| Lesser superlative | minim + adjective | least beautiful |
+
+five forms with the adjective `bell`.
+
+| Occidental | English |
+|---|---|
+| li bell flore | the beautiful flower |
+| li plu bell flore | the more beautiful flower |
+| li max bell flore | the most beautiful flower |
+| li min bell flore | the less beautiful flower |
+| li minim bell flore | the least beautiful flower |
+| li bellissim flore | the very beautiful (gorgeous) flower |
+
+Note, `maxim` can be used as an alternative to `max`.
+
+Note, `minu` can be as an alternative to  `min`.
+
+## The suffix -issim
+
+Occidental also uses the suffix `-issim` to express an especially high degree of a quality.
+
+Example:
+
+`Li bellissim flore` - The very beautiful (gorgeous) flower.
+
+This is different from the superlative.
+
+Compare:
+
+- `max bell` — most beautiful.
+- `bellissim` — very beautiful.
+
+The first expresses a comparison, whereas the second intensifies the adjective.
+
+## Irregular comparative and superlative forms
+
+The course also describes less regular forms derived from internationally recognised vocabulary.
+
+These forms should be learned individually.
+
+| Positive | Comparative | Superlative | English |
+|---|---|---|---|
+| bon | melior | optim | good, better, best |
+| mal | pejor | pessim | bad, worse, worst |
+| grand | major | maxim | large, larger, largest |
+| micri | minor | minim | small, smaller, smallest |
+
+Examples of related international vocabulary:
+
+- `melior` — better; compare `ameliorar` (to improve).
+- `optim` — best; compare `optimist`.
+- `pejor` — worse; compare `pejorativ`.
+- `pessim` — worst; compare `pessimist`.
+- `major` — larger; compare `majorité`.
+- `maxim` — largest; compare `maximal`.
+- `minor` — smaller; compare `minorité`.
+- `minim` — smallest; compare `minimal`.
+
+## Comparison using quam
+
+`quam` is used in comparisons.
+
+Examples:
+
+`Un bon comedie es plu durabil quam un systema de filosofie.` - A good comedy is more durable than a system of philosophy. 
+
+`Parlar es plu facil quam far.` - Speaking is easier than doing.
+
+`Plu bell quam un flore.` - More beautiful than a flower.
+
+`Tam bell quam un flore.` - As beautiful as a flower.
+
+Notice the distinction:
+
+- `plu ... quam` — more ... than.
+- `tam ... quam` — as ... as.
+
+
+# Word formation
 
 ### Derivation
 
