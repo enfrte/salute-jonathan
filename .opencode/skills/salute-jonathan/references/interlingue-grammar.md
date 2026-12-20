@@ -1,4 +1,4 @@
-# Interlingue (Occidental) Grammar
+# Interlingue (Interlingue) Grammar
 
 Reference for the grammar of Interlingue, a constructed international auxiliary language. In examples, Interlingue text is usually bold or italic, followed by the English meaning.
 
@@ -14,7 +14,7 @@ Interlingue does not have grammatical gender. The plural of a noun is formed by 
 
 ## Adjectives
 
-Adjectives in Occidental do not decline for gender, number or case.
+Adjectives in Interlingue do not decline for gender, number or case.
 
 ## Pronouns
 
@@ -84,7 +84,7 @@ The verb **star** (to stand) may be used to emphasize the completion of a verb: 
 
 The verb **ear** (to go) may be used to emphasize the continuity of a verb: **li dom ea constructet** (the house is being built).
 
-The double negative is permitted, and was even recommended by de Wahl for its internationality and precision. De Wahl gave the following phrase as an example: "Yo ha trovat li libre, quem vu ha dat me, in **null** loc, quem vu ha indicat me" (lit. *I found the book you gave me nowhere you indicated me*, thus "I didn't find the book anywhere you told me to look"). In this phrase, not permitting a double negative would result in ambiguity up to the word **null** (the only indication of a negative in the phrase), recommending Yo **ne** ha trovat li libre...in **null** loc. An obligatory double negative was never imposed and later Occidentalists found that they rarely used it, but it remained permitted and is seen occasionally.
+The double negative is permitted, and was even recommended by de Wahl for its internationality and precision. De Wahl gave the following phrase as an example: "Yo ha trovat li libre, quem vu ha dat me, in **null** loc, quem vu ha indicat me" (lit. *I found the book you gave me nowhere you indicated me*, thus "I didn't find the book anywhere you told me to look"). In this phrase, not permitting a double negative would result in ambiguity up to the word **null** (the only indication of a negative in the phrase), recommending Yo **ne** ha trovat li libre...in **null** loc. An obligatory double negative was never imposed and later Interlingueists found that they rarely used it, but it remained permitted and is seen occasionally.
 
 The infinitive may also used as a mild or impersonal imperative: **ne fumar** – no smoking; **bon comprender: un crímine es totvez un crímine** – let's be clear (lit. *understand well*): a crime is still a crime.
 
@@ -139,7 +139,7 @@ Many derivatives are formed from the correlatives: **qualitá** from **qual** + 
 
 ### Vocabulary examples
 
-Though seemingly favourable to the Romance language family, de Wahl did not see Occidental as a Romance language and did not tolerate any nationalism or chauvinism in the choice of words for the language. His opinion on justice in the choice of vocabulary was that: "However many special, new, significant words each \[culture\] has respectively added to the common human culture, that much they receive." Below are examples he provided of source languages and what they are particularly known for around the world (why they are included in Occidental).
+Though seemingly favourable to the Romance language family, de Wahl did not see Interlingue as a Romance language and did not tolerate any nationalism or chauvinism in the choice of words for the language. His opinion on justice in the choice of vocabulary was that: "However many special, new, significant words each \[culture\] has respectively added to the common human culture, that much they receive." Below are examples he provided of source languages and what they are particularly known for around the world (why they are included in Interlingue).
 
 | Category / Reasoning | Origin | Words |
 |---|---|---|
@@ -178,7 +178,7 @@ Prepositions express relationships between words, particularly relationships of:
 - Cause and purpose.
 - Association.
 
-In Occidental, prepositions are used both as independent words and as components in compound words.
+In Interlingue, prepositions are used both as independent words and as components in compound words.
 
 
 Important prepositions and their usage
@@ -252,7 +252,7 @@ Examples:
 
 - `Il venit ex su chambre` — He came out of his room.
 - `Yo trinca ex li glass.` — I drink out of the glass.
-- `Traductet ex german in Occidental.` — Translated from German into Occidental.
+- `Traductet ex german in Interlingue.` — Translated from German into Interlingue.
 
 ### Per — By / Through / With
 
@@ -328,7 +328,7 @@ Prepositions can also be used as components of compound words.
 
 Examples from the course:
 
-| Occidental | Components | English |
+| Interlingue | Components | English |
 |---|---|---|
 | aportar | a + portar | to bring |
 | antediluvian | ante + diluvie | antediluvian |
@@ -344,7 +344,7 @@ Examples from the course:
 | transatlantic | trans + Atlantic | transatlantic |
 | vice-presidente | vice + presidente | vice-president |
 
-This is an important aspect of Occidental vocabulary: recognising prepositions makes it easier to understand the construction and meaning of compound words.
+This is an important aspect of Interlingue vocabulary: recognising prepositions makes it easier to understand the construction and meaning of compound words.
 
 ## Contractions with the definite article
 
@@ -380,7 +380,7 @@ They express relationships such as:
 
 Coordinating conjunctions connect elements of equal grammatical importance.
 
-| Occidental | English |
+| Interlingue | English |
 |---|---|
 | e | and |
 | e ... e | both ... and |
@@ -460,7 +460,7 @@ The more you study, the more you find that you know nothing.
 
 Subordinate conjunctions introduce dependent clauses.
 
-| Occidental | English |
+| Interlingue | English |
 |---|---|
 | que | that |
 | si | if |
@@ -534,7 +534,7 @@ Another conjunction expressing concession.
 
 The PDF explains that `quam` and `que` can combine with other words to create additional conjunctions.
 
-| Occidental | English |
+| Interlingue | English |
 |---|---|
 | sam quam | same as |
 | anteque (ante que) | before |
@@ -611,7 +611,7 @@ use prefixes placed before the adjective.
 
 five forms with the adjective `bell`.
 
-| Occidental | English |
+| Interlingue | English |
 |---|---|
 | li bell flore | the beautiful flower |
 | li plu bell flore | the more beautiful flower |
@@ -626,7 +626,7 @@ Note, `minu` can be as an alternative to  `min`.
 
 ## The suffix -issim
 
-Occidental also uses the suffix `-issim` to express an especially high degree of a quality.
+Interlingue also uses the suffix `-issim` to express an especially high degree of a quality.
 
 Example:
 
@@ -693,7 +693,7 @@ An example of derivation from the magazine Cosmoglotta.
 
 Flowchart demonstrating derivation of nouns from verbs using de Wahl's rule.
 
-The application of de Wahl's rule to verbs, and the usage of numerous suffixes and prefixes, was created to resolve irregularities that had plagued creators of language projects before Occidental, who were forced to make the choice between regularity and unnatural forms, or irregularity and natural forms. The prevailing view before its application was that natural forms needed to be sacrificed for the sake of regularity, while those that opted for naturalism were forced to admit numerous irregularities when doing so (Idiom Neutral for example had a list of 81 verbs with special radicals used when forming derivatives), a paradox summed up by Louis Couturat in 1903 as follows:
+The application of de Wahl's rule to verbs, and the usage of numerous suffixes and prefixes, was created to resolve irregularities that had plagued creators of language projects before Interlingue, who were forced to make the choice between regularity and unnatural forms, or irregularity and natural forms. The prevailing view before its application was that natural forms needed to be sacrificed for the sake of regularity, while those that opted for naturalism were forced to admit numerous irregularities when doing so (Idiom Neutral for example had a list of 81 verbs with special radicals used when forming derivatives), a paradox summed up by Louis Couturat in 1903 as follows:
 
 > In short, one finds oneself confronted by the antinomy that the words that are international are not regular, and the words that are regular are not international; the prevailing opinion \[of naturalists such as Julius Lott and de Wahl\] was that regularity should be sacrificed for internationality in the formation of words.
 
@@ -703,7 +703,7 @@ The rules created by de Wahl to resolve this were first described in 1909 in the
 2.  If the root ends in consonants d or r, they are changed into s: decid/er (to decide), deci/s-, deci/s/ion deci/s/iv. Adherer (to adhere), adhe/s-, adhe/s/ion
 3.  In all other cases, with six exceptions, the removal of the ending gives the exact root: duct/er, duct-, duct/ion.
 
-Once these rules were applied, Occidental was left with six exceptions. They are:
+Once these rules were applied, Interlingue was left with six exceptions. They are:
 
 1.  ced/er, cess- (concession)
 2.  sed/er, sess- (session)
