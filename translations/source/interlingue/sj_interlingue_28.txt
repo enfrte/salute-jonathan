@@ -37,8 +37,7 @@ Omnicos esset gris; on posset audir li nave, ma ne vider it.
 Poy li vente changeat se, e vi!
 Li nave!
 It venit de unde a unde, vers li portu, e atinget li portu.
-Salv!
-(salv = sin dangere, sin problemas)
+Salv! (salv = sin dangere, sin problemas)
 Ma quo es to?
 Un mort córpor es ligat al nave.
 Li córpor move su cap sequente li movementes del nave.

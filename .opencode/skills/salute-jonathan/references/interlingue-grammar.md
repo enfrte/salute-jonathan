@@ -1,752 +1,450 @@
-# Interlingue (Interlingue) Grammar
+# Interlingue (Occidental) grammar: structured reference
 
-Reference for the grammar of Interlingue, a constructed international auxiliary language. In examples, Interlingue text is usually bold or italic, followed by the English meaning.
+Conventions: `§n` = source section. `IE:` = Interlingue. `→` = derives or means. `[!n]` = see "Source problems" at the end. Interlingue forms are copied as in the source.
 
-## Articles
+## 1. Articles (§15–20)
 
-Like English, Interlingue has definite and indefinite articles. The definite article (the) is *li*, and the indefinite (a, an) is *un*.
-
-The ending of the definite article can be modified to **lo** (masculine), **la** (feminine), **lu** (neuter), **lis** (plural), **los** (masculine plural), e **las** (feminine plural). Of these, the forms **lu** and **lis** are most common: **lu** in the same sense as Spanish *lo* and English *that which*, as in **Ne li aprension de un lingue es lu essential, ma su usation** (*that which* is essential is not the learning of a language, but using it), and **lis** to pluralize words that are difficult to pluralize on their own: **lis s** (the s's).
-
-## Nouns
-
-Interlingue does not have grammatical gender. The plural of a noun is formed by adding *-s* after a vowel, or *-es* after most consonants. To avoid pronunciation and stress changes, words ending in -c, -g, and -m only add an -s: un libre, du libre**s**, un angul, tri angul**es**, li tric, li tric**s**, li plug, li plug**s**, li album, pluri album**s**, li tram, du tram**s**.
-
-## Adjectives
-
-Adjectives in Interlingue do not decline for gender, number or case.
-
-## Pronouns
-
-Interlingue has two forms for the personal pronouns: one for the subject form (nominative), and one for the object form (accusative or dative, i.e. the oblique form):
-
-| Person | Gender | Subject (sg.) | Subject (pl.) | Object (sg.) | Object (pl.) | Possessive (sg.) | Possessive (pl.) |
-|---|---|---|---|---|---|---|---|
-| 1st |  | yo | noi | me | nos | mi | nor |
-| 2nd |  | tu | vu | te | vos | tui | vor |
-| 3d | masculine | il | illos | le | los | su | lor |
-| 3d | feminine | ella | ellas | la | las | su | lor |
-| 3d | neutral | it | ili | it | les | su | lor |
-
-The formal second person is *vu*, which is also the second person plural. The indefinite personal pronoun "one" is *on*. If necessary, one can specify the gender of third person plural by using *illos* (masculine) or e*llas* (feminine).
-
-In the **object form** the pronouns are: **me, te, le, la, it, nos, vos**, and **les** (with **los** and **las** as specific masculine and feminine forms, respectively). In the oblique case, the pronouns are **me**, **te**, **il** (or **le**), **noi** (or **nos**), **voi** (or **vos**), and **ili** (or **les**), varying by user and situation for pronouns except **me** and **te**. The **possessive pronouns** are **mi, tui, su** (his/her/its), **nor, vor** and **lor**. They may be pluralized: **li mi** (mine, singular), **li mis** (mine, plural), **li nor** (ours, singular), **li nores** (ours, plural).
-
-## Verbs
-
-Verbs in Interlingue have three endings: -**ar**, -**er**, and -**ir**. Conjugation is performed with a combination of endings and auxiliary verbs. The verb **esser** (to be) is exceptional in being written **es** in the present tense, though the **esse** form is seen in the imperative.
-
-**Simple Verb Tenses**
-
-|  | Form | Interlingue | English | Notes |
-|---|---|---|---|---|
-| Infinitive | ar / er / ir | amar / decider / scrir | to love / to decide / to write |  |
-| Present | a / e / i | yo ama / decide / scri | I love / decide / write |  |
-| Past | -t | yo amat / decided / scrit | I loved / decided / wrote | stress thus falls on the last syllable: yo amat |
-| Future | va + inf. | yo va amar / decider / scrir | I will (shall) love / decide / write | va on its own is not a verb (to go = ear or vader) |
-| Conditional | vell + inf. | yo vell amar / decider / scrir | I would love / decide / write | Also used for hearsay: Un acusation secun quel il vell har esset... - An accusation alleging him to have been... (lit. an accusation according to which he would have been...) |
-| Imperative | a! / e! / i! | ama! / decide! / scri! | love! / decide! / write! | Imperative of esser is esse. |
-
-**Compound Verb Tenses**
-
-|  | Form | Interlingue | English | Notes |
-|---|---|---|---|---|
-| Perfect | ha + t | yo ha amat / decidet / scrit | I have loved / decided / written | ha on its own is not a verb (to have = haver) |
-| Pluperfect | hat + t | yo hat amat / decidet / scrit | I had loved / decided / written |  |
-| Future Perfect | va har + t | yo va har amat / decidet / scrit | I will (shall) have loved / decided / written |  |
-| Perfect Conditional | vell har + t | yo vell har amat / decidet / scrit | I would have loved / decided / written |  |
-| Future in the past | vat + inf. | yo vat amar / decider / scrir | I was going to love / to decide / to write |  |
-| Precative | ples + inf. | ples amar! / decider! / scrir! | please love! / please / write! |  |
-| Hortative | lass + inf. | lass nos amar! / decider! / scrir! | let's love! / decide! / write! |  |
-| Optative | mey + inf. | yo mey amar / decider / scrir | May I love / decide / write | Only the same as English may in the optative mood (as in "May his days be long" or "May the Force be with you", not "I may or may not go"). |
-| Present participle | -nt | amant / decident / scrient | loving / deciding / writing | -ir verbs become -ient |
-| Gerund (adverbial participle) | -nte | amante / decidente / scriente | (while) loving / deciding / writing | -ir verbs become -iente |
-
-The present participle is used to qualify nouns: **un cat ama, un amant cat** (a cat loves, a loving cat) and is often seen in adjectives such as **fatigant** (tiring, from **fatigar**, to tire). The gerund is used to indicate another action or state of being going on at the same time: **scriente un missage, yo videt que**... (writing a message, I saw that...).
-
-Many further combinations of endings and auxiliary verbs are possible. Some examples:
-
-**Ili vell har esset constructet** = They would have been constructed
-
-**Hante audit to e sin mem regardar li dors del du altres**... = Having heard that and without even looking at the backs of the others... (ha + gerund)
-
-Other notes on verbs:
-
-The subjunctive does not exist in Interlingue: **yo vole que tu ama** (I want you to love). **Mey** is often used to express it when necessary, however, frequently after **que**: **Yo vole que tu mey amar** (I want you to love, lit. *I want that you may love*).
-
-**Hay** is a standalone verb signifying *there is* or *there are:* **Hay du homes in li dom** (there are two people in the house). As a standalone verb there is no official infinitive but users of the language often conjugate it as if there were (**hayat**, etc.). Other ways of expressing *there is* or *there are*: **esser** (**esset nequó altri a far** = there was nothing else to do), **exister** (**it existe du metodes** = there are two ways), **trovar se** (**in li cité trova se tri cavalles** = there are three horses in the city), etc.
-
-The passive is formed using the verb **esser: yo es amat** (I am loved). **Se** makes the verb refer to itself (reflexive form) which often functions as a shorter way to form the passive: **li frontieras esset cludet** = **li frontieras cludet se** (the borders were closed).
-
-The progressive tense (-**nt**) is not used with the same frequency as in English (what are you doing? = **quo tu fa**?, not **quo tu es fant**?). It emphasizes the continuity of the verb and is often used in storytelling (**noi esset marchant vers li rivere quande...** = we were walking towards the river when...)
-
-The verb **star** (to stand) may be used to emphasize the completion of a verb: **li dom sta constructet** (the house stands constructed, i.e. it is completely built).
-
-The verb **ear** (to go) may be used to emphasize the continuity of a verb: **li dom ea constructet** (the house is being built).
-
-The double negative is permitted, and was even recommended by de Wahl for its internationality and precision. De Wahl gave the following phrase as an example: "Yo ha trovat li libre, quem vu ha dat me, in **null** loc, quem vu ha indicat me" (lit. *I found the book you gave me nowhere you indicated me*, thus "I didn't find the book anywhere you told me to look"). In this phrase, not permitting a double negative would result in ambiguity up to the word **null** (the only indication of a negative in the phrase), recommending Yo **ne** ha trovat li libre...in **null** loc. An obligatory double negative was never imposed and later Interlingueists found that they rarely used it, but it remained permitted and is seen occasionally.
-
-The infinitive may also used as a mild or impersonal imperative: **ne fumar** – no smoking; **bon comprender: un crímine es totvez un crímine** – let's be clear (lit. *understand well*): a crime is still a crime.
-
-## Adverbs
-
-Interlingue has **primary adverbs** and **derived adverbs**. Primary adverbs are not generated from other parts of speech and are thus not formed using any special endings: *tre* (very), *sempre* (always), etc.
-
-Derived adverbs are formed by adding the suffix -**men** to an adjective (**rapid** = quick, **rapidmen** = quickly), cognate with French *-ment*, Italian *-mente*, and others. The ending *-men* was inspired by Provençal and spoken French (which does not pronounce the t in *-ment*) and chosen over *-mente* to avoid clashing with the noun ending *-ment* and other nouns in the language derived from the past tense in -t. Adjectives may be used as adverbs when the sense is clear:
-
-**Il ha bon laborat** = He has worked well ("He has worked good")
-
-**Noi serchat long** = We looked for a long time ("We searched long")
-
-Dr. F. Haas in 1956 grouped the most common adverbs by type as below.
-
-| Genre | Common Adverbs |
-|---|---|
-| Manner (How?) | qualmen, quam, talmen, tam, alquam, nequam, solmen, apen, tot, totalmen, totmen, ne totmen, totmen ne |
-| Quantity (How much?) | quant, tant, sat, suficent, nequant, alquant, tre, tro, circa, mult, poc, un poc, quelcvez, multvez, sovente, plu, adplu, sempre, sempre plu, sempre plu mult, sempre plu mult ancor, min, plu o min, maxim, admaxim |
-| Location (Where? To / from where?) | u, ci, ta, alcú, necú, partú, ucunc, supra, infra, circum, éxter, extra, intra, ínter, detra, levul, dextri, proxim, lontan. |
-| Time (When?) | quande, unquande, alquande, nequande, quandecunc, alor, tande, ínterim, nu, strax, subitmen, just, justmen, bentost, tost, tard, temporan, solmen, ne ante, sovente, sempre, ne plu, antey, poy, depoy, desde, in ante, ja, ancor, ne ancor, adplu |
-| Affirmation/ Negation / Doubt (Really?) | yes, no, ne, ne plu, si, ya, fórsan, sin dúbite. |
-
-## Correlatives
-
-While correlatives were not made to match a pre-determined scheme (such as the correlatives in Esperanto), the majority match the prefixes and suffixes in the chart below.
-
-| Ending / category | QU- (interrogative/relative) | T- (demonstrative) | ALQU- (undefined) | NEQU- (negative) | -CUNC (indeterminate) | Ø (collective) |
-|---|---|---|---|---|---|---|
-| -I (persons, standard demonstrative) | qui (who) | ti (this/that) | alqui (someone) | nequi (nobody) | quicunc (whoever) | omni (every, all) |
-| -O (things) | quo (what) | to (that: general demonstrative as in "that is true") | alquo (something) | nequo (nothing) | quocunc (whatever) | omno (all) |
-| -EL (both persons and things) | quel (which) | tel (such) | alquel (any) | nequel | quelcunc (whichever) | chascun (each, all) |
-| -AL (quality) | qual (which, what a) | tal (that) | alqual (any kind) | nequal | qualcunc |  |
-| -AM (way, mode) | quam (as) | tam (so) | alquam (anyhow) | nequam | quamcunc (however) |  |
-| -ANT (quantity) | quant (how many) | tant (so much) | alquant (somewhat) | nequant | quantcunc |  |
-| -ANDE (time) | quande (when) | tande (then) | alquande | nequande (never) | quandecunc | sempre (always, ever) |
-| -U (place) | u (where) | ci / ta (here / there) | alcu (somewhere) | necu (nowhere) | ucunc (anywhere) | partú (everywhere) |
-
-Notes on the correlatives:
-
-**Alcun** (some) and **necun** (no, none) are respectively the adjectives of **alquel** and **nequel.**
-
-The -**qui** series has optional accusative forms ending in -em: **quem**, **alquem**, **nequem.**
-
-The -**al** series is adverbialized with the -men ending: **qualmen** (how) **talmen** (that way).
-
-Correlatives can take the plural ending: **queles**, **quales, tis, omnis**, etc.
-
-**Ci** (here) and **ta** (there) can be affixed to **ti** and **to** to indicate proximity or distance: **ti libre** (this book), **ti-ci** libre (this book here), **ti-ta** libre (that book there), **tis** (these), **tis-ci** (these here), **tis-ta** (those there), **to-ci** (this here), **to-ta** (that there).
-
-Many derivatives are formed from the correlatives: **qualitá** from **qual** + **itá**, **quantitá** from **quant** + -**itá**, **omnipotent** from **omni + potent.**
-
-### Vocabulary examples
-
-Though seemingly favourable to the Romance language family, de Wahl did not see Interlingue as a Romance language and did not tolerate any nationalism or chauvinism in the choice of words for the language. His opinion on justice in the choice of vocabulary was that: "However many special, new, significant words each \[culture\] has respectively added to the common human culture, that much they receive." Below are examples he provided of source languages and what they are particularly known for around the world (why they are included in Interlingue).
-
-| Category / Reasoning | Origin | Words |
+| Function | Form | Notes |
 |---|---|---|
-| Examples of the non-Romance substrate in the language | Anglo-Germanic | storc, mann, self, yelb, svimmar, helm, svin, moss, segle, ost, west, nord, strax, sparro, fox, spat, spruzzar, scum, stal, stall, stamp, strec, stripp, stropp, strump, stupp, watch, winch, vrec, yufte, rasp, scote, pretti, litti, plug, spad, mis-, milz, mast, stir, bote, steve, tacle, strand |
-| Science and philosophy | Greek | teorema, trigonometrie, teosofie, pleuritis, biologie, astronomie |
-| Life, physics, society, politics, law | Latin | pedale, manuscrit, cap, cordial, influentie, civil, social, comission, comunisme, republica, construction, conductor, privat, stabil |
-| Music and economy | Italian | presto, andante, staccato, maestro, virtuos, violoncello; tratte, bilancie, giro-conto, agio, bankrott |
-| High society, modern army organization | French | politesse, hotel, menú, manchette, jabot, maitresse, couplet, courtoisie, dinear, frac, robe; general, colonel, corporal, sargeant |
-| Navigation | Scandinavian, Dutch, English | log, fregatte, luv, bote, mast, tacle, steve, stir, stropp, kil, reff; top, clamp, brigg, clippes, winch, watch, foc |
-| Sport | English | champion, start, ténnis, hockey, jockey, turf, set, game |
-| Unchained authoritarianism | Russian | tsar, ukas, knut, bolchevic, pogrom |
-| Inquisition, showy chivalric pride | Spanish | autodafé, hidalgo, Don Quijote, toreador, matador, mantille |
-| Technology and industry | Germanic | scruv, muff, vind, spul, falun, flint-glass, warf, staple |
-| Cultural flowerings or names of things, plants and animals of certain lands | Hebrews | sabat, cherub, delta, camel, ámen, elefant, jubilar, mammon, seraf, manna, hosanna, golem, kósher |
-| Cultural flowerings or names of things, plants and animals of certain lands | Arabs | alcohol, magazin, balsam, arsenale, admirale, tara, café, safran, koran, kadi, minaret, alcove, alcali, alchimie, algebra |
-| Cultural flowerings or names of things, plants and animals of certain lands | Turks | sultan, fez, pasha, yatagan, bashibuzuk, bashlyk |
-| Cultural flowerings or names of things, plants and animals of certain lands | Persian | bakshish, bazar, págode, divan, turban, serai, shah, vezir |
-| Cultural flowerings or names of things, plants and animals of certain lands | Hindus | nirvana, karma, calicó, rum, punch, raja, bayadera, batic |
-| Cultural flowerings or names of things, plants and animals of certain lands | Malaysians | orang-utan, maki, tabú |
-| Cultural flowerings or names of things, plants and animals of certain lands | Japanese | geisha, samurai, harakiri, kimono, bushido, micado, riksha |
-| Cultural flowerings or names of things, plants and animals of certain lands | Chinese | té, mandarine, kotau, silk, bonze, caolin, dshonke |
-| Cultural flowerings or names of things, plants and animals of certain lands | Mongols | dalai-lama |
-| Cultural flowerings or names of things, plants and animals of certain lands | American Indians | wigwam, mocassine, cocain, tabac, cigar, chocolate, cacáo, cannibale, colibrí, orcan, hamac, creol |
-| Cultural flowerings or names of things, plants and animals of certain lands | Black Americans | jazz |
-| Cultural flowerings or names of things, plants and animals of certain lands | Black Africans | tse-tse, quagga, zebra |
-| Cultural flowerings or names of things, plants and animals of certain lands | Australians | cangurú, bumerang, moa, barramuda |
+| definite | `li` | all genders, singular and plural: li patre, li patres |
+| indefinite singular | `un` | un avie |
+| indefinite plural | none | Yo vide avies. |
+| partitive | none | Il trinca aqua. Noi manja fructes. |
+| plural article | `lis` | only if nothing else shows plurality: lis i (the i's). Contrast: mult i |
+| `a` + `li` | `al` | Il eat al scol. |
+| `de` + `li` | `del` | Li árbores del forest es alt. [!1] |
 
-## Prepositions
+- Definite: already mentioned or known, or a whole species. Indefinite: unknown or not yet discussed (§20).
 
-Prepositions express relationships between words, particularly relationships of:
+## 2. Nouns (§21–28)
 
-- Location and position.
-- Direction and movement.
-- Time.
-- Origin and possession.
-- Cause and purpose.
-- Association.
+- No required final vowel (§21): cangurú, villa, radio, matre, midí.
+- No grammatical gender; gender follows meaning (§23).
+- No case inflection; genitive = `de`, dative = `a` (§27): Yo dat li sapates a mi fratre.
+- Plural (§26): add `-s`; after a consonant add `-es`, where this doesn't change pronunciation: libre→libres, angul→angules, person→persones; but tric→trics, plug→plugs, album→albums, tram→trams.
+- Proper names change as little as possible (§28). Main geographic names use the most international form (Alpes, Danubio, Germania); others stay near the original (Goethe, London, Milano, Moskwa).
 
-In Interlingue, prepositions are used both as independent words and as components in compound words.
+### Final vowels (§22, 24, 126)
 
+| Vowel | Meaning |
+|---|---|
+| `-e` | neutral; fixes pronunciation of final consonant, euphony, or separates noun from adjective/verb: pace, image, cable, central/centrale, directiv/directive |
+| `-a` | activity, location, time; prolonged, general, universal, collective; female (living beings): dansa, plazza, pasca, rosiera, filia, cavalla |
+| `-o` | concrete, material, special, individual; male (living beings): forso, humo, rosiero, filio, cavallo |
+| `-u` | abstract, neuter, relational; or supports international derivatives: statu, casu, unaltru, manu, gradu |
+| `-i` | adjective ending (see §3) |
 
-Important prepositions and their usage
+- Gender only when needed: Anglese / angleso (m) / anglesa (f). Inherently gendered words (patre, matre) take no marker.
+- Contrast sets: rose, rosi, rosiero, rosiera; porte, porta, portu, portuari, portale; posta, posto.
+- Stem-extending `-u` / `-a` (§25), kept in base and derived forms: manu→manual; sexu→sexual, sexualitá; gradu→gradual, graduation; sistema→sistematic, sistematico, sistematisar, sistematisation; dogma→dogmatic, dogmatisme; drama→dramatic, dramaturgo; aqua→aquatic; clima→climatic, climatolog, climatologie, climatologic.
 
-A — To
+## 3. Adjectives (§29–37)
 
-Indicates direction, destination or the recipient of something.
+- Optional `-i` (§29), for pronunciation or to differ from noun/infinitive endings: felici, sagi, porosi, organisatori, amari.
+- Invariable for gender and number (§32): li grand filias.
+- Becomes a noun with `-e/-o/-a` (§30): yun → yune, yunes, yunos, yunas.
+- Abstract quality as noun: `-um` (§31): li novum, li bellum.
+- Used without a noun, plural if needed: `-s`, or `-is` after a consonant (§33): prende li maturis.
 
-- `Il dat li flores a su amata.` — He gave the flowers to his girlfriend.
-- `Yo viagea a Berlin.` — I travel to Berlin.
+### Comparison (§34–37)
 
-### Ante and Avan — Before
+| Meaning | Form |
+|---|---|
+| equal | `tam ... quam` |
+| more | `plu ... quam` |
+| less | `minu` / `min ... quam` |
+| most | `maxim` / `max` |
+| least | `minim` |
+| very (absolute) | `tre grand` or `grandissim` |
 
-These two prepositions have different meanings.
+- All comparisons use `quam` (also egalmen quam, altrimen quam).
+- Scale: grand, plu grand, mem plu grand, plu grand ancor, mem plu grand ancor.
 
-- `ante` refers to both time and physical position.
-- `avan` refers only to physical position.
+## 4. Pronouns (§38–55)
 
-Examples:
+Adjectival pronouns (with a noun) are invariable. Noun pronouns (replacing a noun) may take plural.
 
-- `Ante Cristo` — Before Christ.
-- `Avan li dom` — In front of the house.
+### Personal (§39–42)
 
-### Caus — Because of
+| | 1sg | 2sg | 3sg m | 3sg f | 3sg n | 1pl | 2pl | 3pl (m, f) |
+|---|---|---|---|---|---|---|---|---|
+| subject | yo | tu | il | ella | it | noi | vu | ili (illos, ellas) |
+| object | me | te | le | la | it | nos | vos | les (los, las) |
 
-Introduces the reason for something. The reason follows directly after `caus`.
+- Parenthesised forms only when necessary.
+- `vu` is also polite singular; `tu` marks intimacy or kinship.
+- Indefinite `on`; reflexive `se` (3rd person); reciprocal `unaltru`. Ili vide se = they see themselves; Ili vide unaltru = they see each other.
+- After prepositions: object form, OR subject form except `yo` and `tu`: con me, con te, con le / con il, con ella / con la, pri it, pri nos, por les / por ili.
 
-Examples:
+### Possessive (§43)
 
-- `Caus vor intervention` — Because of your intervention.
-- `Caus li politic evenimentes` — Because of the political events.
+`mi` my · `tui` your (sg) · `su` his/her/its · `nor` our · `vor` your · `lor` their
 
-`Caus` is an abbreviation of the longer expression `in cause de`.
+- Same form adjectival and nominal. Nominal may take `li` and plural: To es mi = To es li mi; To es li mis; To es li lores; li tuis; mís.
+- `lu tui`, `li su`: Ples far lu tui. Il deve far li su.
 
-### Con — With
+### Demonstrative and correlative (§44–48)
 
-Expresses association or accompaniment.
+- `ti` this/that (plural noun form `tis`). Distance only if needed: `ti-ci` (here), `ti-ta` (there). Adjectival stays invariable: ti-ci tables. Noun: tis-ci, tis-ta. 
+- Sex, exceptionally: il-ti, il-ci, ella-ti, illos-ci, ellas-ta.
+- Correlatives: quel→ti (which→that), qual→tal (what kind→such), quant→tant (how many→so many). `tant` has no plural. `tant quam` / `tant quant` = as many as.
+- Neutral, for things and facts: `to`, answering `quo`; also to-ci, to-ta. Yo save to.
+- `lu` = the abstract "that which is": lu sublim, lu comic, lu nov.
 
-Examples:
+### Relative and interrogative (§49–53)
 
-- `Li filio ea con su patre.` — The son goes with his father.
-- `Ella stat con lácrimes in li ocules.` — She stood with tears in her eyes.
+Same words for both uses, adjectival and nominal.
 
-### De — Of / From / By
+| Word | Use |
+|---|---|
+| `quel` (pl `queles`) | general: things, facts, people |
+| `quo` | things, facts |
+| `qui` | people (who, whom; whose = de qui) |
+| `qual` | quality: what kind, how |
+| `quant` | quantity: how much/many |
 
-`De` has a wide range of uses. It can express possession, origin, authorship, material and the agent of a passive construction.
+- A relative refers to the nearest possible antecedent. To point elsewhere, use a personal/demonstrative pronoun or a comma (§52).
 
-Examples:
+### Indefinite (§54–55)
 
-- `Li dom de mi patre` — My father's house.
-- `Li dramas de Schiller` — Schiller's dramas.
-- `Ti libre es scrit de un fémina` — This book is written by a woman.
-- `Un senior de Berlin` — A gentleman from Berlin.
-- `Un vase de aure` — A vase of gold.
+- `al-` = undetermined: alquel, alqual, alquant, alquó, alquí, alcun.
+- `ne-` = negation: nequel, nequal, nequó, nequí, necos, necun.
+- `-cunc` = "-ever": quelcunc, qualcunc, quantcunc, quocunc, quicunc.
+- Others: on, self, li sam, quelc, null, chascun, omni, omnicos, ambi, altri, altricos, céteri, pluri, mult, poc, un poc, cert, un cert, mani, singul, tot.
 
-The course notes that other prepositions can sometimes be used instead of `de`.
+## 5. Numerals (§56–64)
 
-### Desde — Since / For
+0 null, 1 un, 2 du, 3 tri, 4 quar, 5 quin, 6 six, 7 sett, 8 ott, 9 nin, 10 deci, 100 cent, 1000 mill
 
-Expresses a period of time.
-
-Example:
-
-- `Desde du annus` — For two years.
-
-### Ex — Out of / From
-
-Indicates movement from inside something or origin.
-
-Examples:
-
-- `Il venit ex su chambre` — He came out of his room.
-- `Yo trinca ex li glass.` — I drink out of the glass.
-- `Traductet ex german in Interlingue.` — Translated from German into Interlingue.
-
-### Per — By / Through / With
-
-Expresses the means or method by which something happens. It can also identify the agent in passive constructions.
-
-Examples:
-
-- `Il defendet se per un gladie` — He defended himself with a sword.
-- `Il salvat se per svimmar` — He saved himself by swimming.
-- `Li moné ha esset furtet per un ínconosset hom` — The money has been stolen by an unknown person.
-
-### Por — For
-
-Expresses purpose or intended benefit.
-
-Examples:
-
-- `Un libre por omnes e por nequi` — A book for all and for nobody.
-- `On manja por viver, on ne vive por manjar` — You eat to live, you don't live to eat.
-
-### Pri — Regarding / About
-
-Introduces the subject being discussed.
-
-Example:
-
-- `Noi parlat pri politica` — We talked about politics.
-
-### Pro — Due to
-
-Expresses a reason or cause.
-
-Example:
-
-- `Yo mersía pro Vor auxilie` — I thank you for your help.
-
-### Til — Until
-
-Expresses an endpoint in time or space.
-
-Examples:
-
-- `Yo laborat til decidu horas.` — I worked until twelve o'clock.
-- `Til li extrem fine del munde` — Until the very end of the world.
-
-### Tra — Through
-
-Indicates movement through a space or opening.
-
-Example:
-
-- `Yo videt le tra li fenestre` — I saw him through the window.
-
-### Trans — Across
-
-Indicates movement from one side to another.
-
-Example:
-
-- `Lindberg volat trans li Atlantic Ocean` — Lindbergh flew across the Atlantic Ocean.
-
-### Vers — Towards
-
-Indicates direction.
-
-Example:
-
-- `Li avie volat vers li sole` — The bird flew towards the sun.
-
-## Prepositions and word formation
-
-Prepositions can also be used as components of compound words.
-
-Examples from the course:
-
-| Interlingue | Components | English |
+| Pattern | Rule | Examples |
 |---|---|---|
-| aportar | a + portar | to bring |
-| antediluvian | ante + diluvie | antediluvian |
-| avanposto | avan + posto | outpost |
-| circumstantie | circum + stantie | circumstance |
-| constellation | con + stelle | constellation |
-| contravention | contra + vention | contravention |
-| deportar | de + portar | deport |
-| exportar | ex + portar | export |
-| extraordinari | extra + ordinari | extraordinary |
-| subordination | sub + ordinar | subordination |
-| traducter | tra + ducter | to translate |
-| transatlantic | trans + Atlantic | transatlantic |
-| vice-presidente | vice + presidente | vice-president |
+| 11–19 | deci + unit, one word | deciun, decidu, decinin |
+| tens | unit + `-ant` | duant, triant, quarant, quinant, sixant, ninant (also settant, ottant) |
+| 21–99 | ten + unit, one word | duantun, ninantnin |
+| hundreds | unit + `cent`, one word | ducent, tricent, nincent |
+| 101–999 | hundred, space, rest | cent un, cent deciun, tricent quarantquin [!2] |
+| thousands | multiplier, space, `mill`, space, rest | mill un, du mill, ninantnin mill, ducent un mill |
+| large | un million (10^6), du milliones, un milliard (10^9), un billion (10^12), un trillion (10^18), un quadrillion (10^24) [!3] | |
 
-This is an important aspect of Interlingue vocabulary: recognising prepositions makes it easier to understand the construction and meaning of compound words.
+456789 = quarcent quinantsix mill settcent ottantnin
 
-## Contractions with the definite article
-
-Lesson 1 introduces two important contractions:
-
-| Construction | Contracted form | English |
+| Type | Formation | Examples |
 |---|---|---|
-| a + li | al | to the |
-| de + li | del | of the |
-
-Examples:
-
-- `al congress` — to the congress.
-- `del congress` — of the congress.
-
-## Conjunctions
-
-
-
-Conjunctions connect words, phrases and clauses.
-
-They express relationships such as:
-
-- Addition.
-- Alternatives.
-- Opposition.
-- Explanation.
-- Consequence.
-- Condition.
-- Comparison.
-
-## Coordinating conjunctions
-
-Coordinating conjunctions connect elements of equal grammatical importance.
-
-| Interlingue | English |
-|---|---|
-| e | and |
-| e ... e | both ... and |
-| o | or |
-| o ... o | either ... or |
-| ni | not (stronger than ne) |
-| ni ... ni | neither ... nor |
-| sive ... sive | either ... or |
-| ma | but |
-| nam | for, because |
-| támen | however |
-| ergo | therefore |
-| dunc | therefore, thus |
-| do | therefore, thus |
-| plu ... plu | the more ... the |
-| nu! | well! |
-| vi | behold, here are |
-| nu ... nu | first ... now the other |
-
-### E — And
-
-Connects words or clauses.
-
-Example:
-
-`Noi have un grand international congress in li cité.`
-
-We have a large international congress in the city.
-
-### O — Or
-
-Expresses an alternative.
-
-Example:
-
-`Café o té.`
-
-Coffee or tea.
-
-### Ma — But
-
-Expresses contrast between two statements.
-
-Example:
-
-`Li humore es un del elementes del genie, ma, si it dómina, solmen un surrogat de it.`
-
-Humour is one of the elements of genius, but if it dominates, only a substitute for it.
-
-### Nam — For / Because
-
-Introduces an explanation or reason.
-
-Example:
-
-`Patre, qui nu posse esser sin macules, nam mem li sole have macules.`
-
-Father, who can now be without spots, because even the sun has spots.
-
-### Ergo — Therefore
-
-Expresses a consequence or conclusion.
-
-`ergo`, `dunc` and `do` are conjunctions meaning therefore or thus.
-
-### Plu ... Plu — The More ... The
-
-Expresses a proportional relationship.
-
-Example:
-
-`Plu vu studia, plu vu trova, que vu save necos.`
-
-The more you study, the more you find that you know nothing.
-
-## Subordinate conjunctions
-
-Subordinate conjunctions introduce dependent clauses.
-
-| Interlingue | English |
-|---|---|
-| que | that |
-| si | if |
-| quam | as, like |
-| esque | whether, if |
-| ca | whether, if |
-| quasi | as if |
-| benque | though, although |
-| etsi | albeit, although |
-
-### Que — That
-
-Introduces a subordinate clause.
-
-Example:
-
-`Yo di que yo va venir.`
-
-`Il di que il ama.`
-
-He says that he loves.
-
-### Si — If
-
-Introduces a condition.
-
-Example:
-
-`Si yo va venir a Laconia, yo va extinter omnicos e omnihom per foy e gladie.`
-
-If I come to Laconia, I will extinguish everything and everyone with fire and sword.
-
-### Quam — As / Like
-
-Expresses similarity or comparison.
-
-Examples:
-
-- `Un bon comedie es plu durabil quam un systema de filosofie.` — A good comedy is more durable than a system of philosophy.
-- `Parlar es plu facil quam far.` — Speaking is easier than doing.
-
-### Esque / Ca — Whether / If
-
-Used to introduce an indirect question.
-
-Example:
-
-`Esque Vu ne vole haver it?`
-
-Would you not like to have it?
-
-### Quasi — As If
-
-Expresses an appearance or comparison.
-
-Example:
-
-`Li homan pensa fa quasi un sorte de guerre de position contra li eterni problemas.`
-
-Human thought seems to make something like a sort of positional war against eternal problems.
-
-### Benque — Though / Although
-
-Introduces a concession.
-
-### Etsi — Albeit / Although
-
-Another conjunction expressing concession.
-
-## Compound conjunctions
-
-The PDF explains that `quam` and `que` can combine with other words to create additional conjunctions.
-
-| Interlingue | English |
-|---|---|
-| sam quam | same as |
-| anteque (ante que) | before |
-| posque (pos que) | after |
-| proque (pro que) | because |
-| porque (por que) | in order that |
-| perque (per que) | in that, because of |
-
-### The importance of que
-
-The important distinction between expressions with and without `que`.
-
-When `que` is included, the parts before and after it can stand on their own as clauses.
-
-Compare the following examples.
-
-**Without que:**
-
-`Il venit ante quin annus.`
-
-He came five years ago.
-
-**With que:**
-
-`Il venit ante que il hat trovat it.`
-
-He came before he had found it.
-
-Another comparison:
-
-**Without que:**
-
-`Il laborat pro manca de moné.`
-
-He worked due to lack of money.
-
-**With que:**
-
-`Il laborat pro que il mancat moné.`
-
-He worked because he lacked money.
-
-This is an important distinction between prepositions and conjunctions.
-
-A preposition connects to a noun or phrase, whereas a conjunction can introduce a complete clause.
-
-
-## Interjections
-
-Interjections are flexible exclamations — you can borrow internationally recognizable ones from national languages or turn other parts of speech into interjections
-
-
-# Superlatives and Comparatives (Comparative forms)
-
-## Degrees of comparison
-
-There are three basic degrees:
-
-1. Positive: the basic adjective.
-2. Comparative: more or less of a quality.
-3. Superlative: the most or least of a quality.
-
-## Regular comparative and superlative forms
-
-use prefixes placed before the adjective.
-
-| Degree | Construction | Meaning |
+| ordinal §57 | `-esim` | unesim (or prim), duesim (or secund), triesim |
+| fraction §58 | as ordinal; first four special | un tot (1/1), un demí (1/2), un ters (1/3), un quart (1/4), du ters, quar quinesim |
+| decimal §59 | read "comma" + single digits | 3,78349 = tri comma sett ott tri quar nin; 0,25 = null comma du quin |
+| multiple §60 | `-uplic`, `-plic` after vowel | unuplic/simplic, duplic, triplic, quaruplic/quadruplic, quinuplic/quintuplic, sixuplic, deciplic, centuplic |
+| iterative §61 | `vez` | du vez / duvez, tri vez, centvez, mult vez / multvez / mult vezes |
+| collective §62 | `-ene` | unité, pare, triene, quarene, quinene, decene, deciduene, centene |
+| other §63 | | chascun triesim vez (every third time); tri e tri (three by three) |
+
+Arithmetic (§64):
+- 12+10=22: decidu plus deci es duantdu
+- 21−3=18: duantun minus tri es deciott
+- 3×8=24: tri vez ott / tri multiplicat per ott / tri per ott es duantquar
+- 69:3=23: sixantnin sur tri / dividet per tri es duanttri
+- 6²=36: six quadrat / six in duesim potentie (es triantsix)
+- 2³=8: du in cub / du in triesim potentie (es ott)
+- √49=7: radica quadratic, or duesim radica ex quarantnin es sett
+- ∛8=2: radica cubic, or triesim radica de ott es du
+
+## 6. Verbs (§65–78)
+
+One conjugation for all verbs. **Verbal theme** (root + affixes) + characteristic vowel `a/i/e` = **present theme**, which never changes. No inflection for person or number; the pronoun shows it.
+
+Examples below: fabrica- (make), expedi- (send), constructe- (construct).
+
+| Form | Rule | Example |
 |---|---|---|
-| Positive | adjective | beautiful |
-| Comparative | plu + adjective | more beautiful |
-| Superlative | max + adjective | most beautiful |
-| Lesser comparative | min + adjective | less beautiful |
-| Lesser superlative | minim + adjective | least beautiful |
+| infinitive | theme + `-r` | fabricar, expedir, constructer |
+| present | theme | yo fabrica |
+| simple past = past/passive participle | theme + `-t` | noi fabricat, vu expedit, constructet |
+| perfect | `ha` + participle | yo ha fabricat |
+| pluperfect | `hat` + participle | noi hat fabricat |
+| future | `va` + infinitive | il va fabricar |
+| future perfect | `va har` + participle | yo va har fabricat |
+| conditional | `vell` + infinitive | noi vell laborar |
+| past conditional | `vell har` + participle | il vell har fabricat |
+| active participle | theme + `-nt`; after `-i` add `-ent` | fabricant, expedient, constructent |
+| gerund/adverbial | participle + `-e` | fabricante, expediente |
+| progressive | `es` + participle | il es fabricant |
+| imperative | theme, no pronoun | fabrica! expedi! |
+| polite imperative | `ples` + infinitive | ples fabricar |
+| optative | `mey` + infinitive | il mey fabricar |
+| hortative | `lass` + pronoun + infinitive | lass nos fabricar |
+| subjunctive (rare, e.g. legal) | present of verb or auxiliary + `-ye` | il la amaye; il la haye amat |
 
-five forms with the adjective `bell`.
+- `esser` (to be): present is `es`; imperative is `esse`; simple past `esset`.
+- Auxiliary `har` forms composite past tenses.
+- Normally use the indicative where other languages use a subjunctive (§78).
 
-| Interlingue | English |
-|---|---|
-| li bell flore | the beautiful flower |
-| li plu bell flore | the more beautiful flower |
-| li max bell flore | the most beautiful flower |
-| li min bell flore | the less beautiful flower |
-| li minim bell flore | the least beautiful flower |
-| li bellissim flore | the very beautiful (gorgeous) flower |
+### Passive (§77)
 
-Note, `maxim` can be used as an alternative to `max`.
+`esser` + participle: it es perlaborat; ili esset perlaborat; it ha esset perlaborat; ili hat esset expedit; it va esser expedit; ili va har esset expedit; it vell esser constructet; ili vell har esset constructet; it mey esser constructet.
 
-Note, `minu` can be as an alternative to  `min`.
+To separate process from state: `ea` (process): Li dom ea constructet (is being built); past `eat`. `sta` (state): Li dom sta constructet (stands built); past `stat`.
 
-## The suffix -issim
+Alternatives: noun (Li dom es in construction) or reflexive (Li jurnal printa se rapid).
 
-Interlingue also uses the suffix `-issim` to express an especially high degree of a quality.
+## 7. Derivation from verbs (§79–87)
 
-Example:
+### De Wahl's rule: the perfect theme (§80)
 
-`Li bellissim flore` - The very beautiful (gorgeous) flower.
+Used with `-ion, -or, -ori, -iv, -ura` (action/"dynamic" verbs).
 
-This is different from the superlative.
+1. Drop `-r` from `-ar`/`-ir` verbs, or `-er` from `-er` verbs.
+2. If the remainder ends in a vowel, add `t`.
+3. Else if it ends in `d` or `r`, change that letter to `s`.
+4. Else use it unchanged.
 
-Compare:
+crear→creat · expedir→expedit · distribuer→distribut · exploder→explos · adherer→adhes · constructer→construct
 
-- `max bell` — most beautiful.
-- `bellissim` — very beautiful.
-
-The first expresses a comparison, whereas the second intensifies the adjective.
-
-## Irregular comparative and superlative forms
-
-The course also describes less regular forms derived from internationally recognised vocabulary.
-
-These forms should be learned individually.
-
-| Positive | Comparative | Superlative | English |
-|---|---|---|---|
-| bon | melior | optim | good, better, best |
-| mal | pejor | pessim | bad, worse, worst |
-| grand | major | maxim | large, larger, largest |
-| micri | minor | minim | small, smaller, smallest |
-
-Examples of related international vocabulary:
-
-- `melior` — better; compare `ameliorar` (to improve).
-- `optim` — best; compare `optimist`.
-- `pejor` — worse; compare `pejorativ`.
-- `pessim` — worst; compare `pessimist`.
-- `major` — larger; compare `majorité`.
-- `maxim` — largest; compare `maximal`.
-- `minor` — smaller; compare `minorité`.
-- `minim` — smallest; compare `minimal`.
-
-## Comparison using quam
-
-`quam` is used in comparisons.
-
-Examples:
-
-`Un bon comedie es plu durabil quam un systema de filosofie.` - A good comedy is more durable than a system of philosophy. 
-
-`Parlar es plu facil quam far.` - Speaking is easier than doing.
-
-`Plu bell quam un flore.` - More beautiful than a flower.
-
-`Tam bell quam un flore.` - As beautiful as a flower.
-
-Notice the distinction:
-
-- `plu ... quam` — more ... than.
-- `tam ... quam` — as ... as.
-
-
-# Word formation
-
-### Derivation
-
-An example of derivation from the magazine Cosmoglotta.
-
-Flowchart demonstrating derivation of nouns from verbs using de Wahl's rule.
-
-The application of de Wahl's rule to verbs, and the usage of numerous suffixes and prefixes, was created to resolve irregularities that had plagued creators of language projects before Interlingue, who were forced to make the choice between regularity and unnatural forms, or irregularity and natural forms. The prevailing view before its application was that natural forms needed to be sacrificed for the sake of regularity, while those that opted for naturalism were forced to admit numerous irregularities when doing so (Idiom Neutral for example had a list of 81 verbs with special radicals used when forming derivatives), a paradox summed up by Louis Couturat in 1903 as follows:
-
-> In short, one finds oneself confronted by the antinomy that the words that are international are not regular, and the words that are regular are not international; the prevailing opinion \[of naturalists such as Julius Lott and de Wahl\] was that regularity should be sacrificed for internationality in the formation of words.
-
-The rules created by de Wahl to resolve this were first described in 1909 in the *Discussiones* of Peano's Academia pro Interlingua and are as follows:
-
-1.  If, after the removal of **-r** or **-er** of the infinitive, the root ends in a vowel, the final -t is added. Crear (to create), crea/t-, crea/t/or, crea/t/ion, crea/t/iv, crea/t/ura.
-2.  If the root ends in consonants d or r, they are changed into s: decid/er (to decide), deci/s-, deci/s/ion deci/s/iv. Adherer (to adhere), adhe/s-, adhe/s/ion
-3.  In all other cases, with six exceptions, the removal of the ending gives the exact root: duct/er, duct-, duct/ion.
-
-Once these rules were applied, Interlingue was left with six exceptions. They are:
-
-1.  ced/er, cess- (concession)
-2.  sed/er, sess- (session)
-3.  mov/er, mot- (motion)
-4.  ten/er, tent- (temptation)
-5.  vert/er, vers- (version)
-6.  veni/r, vent- (advent)
-
-Suffixes are added either to the verbal root or the present theme of the verb (the infinitive minus -r). An example of the latter is the suffix -ment: move/r, move/ment (not movetment), experi/r, experi/ment (not experitment), and -ntie (English -nce): tolera/r (tolerate), tolera/ntie, existe/r (exist), existe/ntie.
-
-### Affixes
-
-The major prefixes and suffixes used in word derivation in Interlingue are added to either the present theme (infinitive minus -r), verbal root (infinitive minus two preceding vowels), or perfect theme (present theme + t or +s for verbs finishing with -d or -r) of verbs, as well as other types of speech. The below is a sample of some of the affixes used.
-
-| affix | meaning | affixed to | before affix | after affix | notes |
+| Verb | -ion | -or | -ori | -iv | -ura example |
 |---|---|---|---|---|---|
-| -abil/-ibil | able | verbal root | posser (to be able) | possibil (possible) | -abil for -ar verbs, -ibil for -er and -ir verbs |
-| -ada/-ida | -ade | verbal root | promenar (to stroll) | promenada (a walk, a promenade) | -ada for -ar verbs, -ida for -er and -ir verbs |
-| -ach- | pejorative | verbal root | criticar (criticize) | criticachar (complain, whine) |  |
-| -ar | general verb | noun, adjective | sicc (dry) | siccar (to dry) | General verb final in most cases for all modern verbs |
-| -ard | pejorative noun suffix | verbal root | furter (steal) | furtard (thief) |  |
-| bel- | kinship by marriage | noun | fratre (brother) | belfratre (brother-in-law) |  |
-| des- | cessation | various | infectar (infect) avantage (advantage) | desinfectar (disinfect) desavantage (disadvantage) |  |
-| dis- | separation, dispersion | various | membre (member) semar (sow, seminate) | dismembrar (dismember) dissemar (disseminate) |  |
-| -er- | doer of verb | verbal root | lavar (wash) | lavere / lavera / lavero (washer) | -a or -o to specify female or male gender |
-| -ette | diminutive | noun | dom (house) | domette (cottage) |  |
-| ex- | ex- | noun | presidente (president) | ex-presidente (ex-president) |  |
-| ho- | this | noun | semane (week) | ho-semane (this week) |  |
-| -illio | caressive | noun | fratre (brother) | fratrillio (bro) | affixed to male nouns |
-| ín- | in-, un-, etc. | adjective | credibil (believable) | íncredibil (unbelievable) |  |
-| -innia | caressive | noun | matre (mother) | matrinnia (mom/mommy) | affixed to female nouns |
-| -ion | -ion | perfect theme | crear (create) | creation (creation) |  |
-| -iv | -ive | perfect theme | exploder (explode) | explosiv (explosive) | perfect theme: explod-er → explod → explos |
-| -ment | -ment | present theme | experir (to experience) | experiment (experiment) |  |
-| mi- | half | noun | fratre (brother) | mifratre (half-brother) |  |
-| mis- | false (mis-) | various | comprender (understand) | miscomprender (misunderstand) |  |
-| non- | non- | noun | fumator (smoker) | nonfumator (non-smoker) |  |
-| -ntie | -nce | present theme | tolerar (tolerate) experir (to experience) | tolerantie (tolerance) experientie (experience) | -ir verbs add an e: ir → ientie |
-| -or | -er, -or | perfect theme | distribuer (distribute) | distributor (distributor) |  |
-| -ori | -ory | perfect theme | currer (run) | cursori (cursory) | perfect theme: curr-er → curr → curs |
-| per- | through, all the way | verb | forar (pierce) | perforar (perforate) |  |
-| pre- | before | various | historie (history) | prehistorie (prehistory) |  |
-| pro- | to the front | verb | ducter (lead) | producter (produce) |  |
-| re- | re- | verb | venir (come) | revenir (return) |  |
-| step- | step- | noun | matre (mother) | stepmatre (stepmother) |  |
-| -ura | -ure | perfect theme | scrir (write) | scritura (scripture) |  |
+| crear | creation | creator | creatori | creativ | creatura |
+| expedir | expedition | expeditor | expeditori | expeditiv | garnitura [!4] |
+| constructer | construction | constructor | constructori | constructiv | structura [!4] |
+| distribuer | distribution | distributor | distributori | distributiv | scritura [!4] |
+| exploder | explos(ion) | revisor [!4] | revisori [!4] | explosiv | tonsura [!4] |
+| adherer | adhesion | precursor [!4] | cursori [!4] | adhesiv | |
+
+Five irregulars (international forms): seder→session, ceder→cession, verter→version, venir→vention, tener→tention.
+
+§81: `far, dir, scrir` may use full roots `fact, dict, script`. In `-nct-` groups the `c` may drop, mostly in non-derived forms: factor/fator, malediction/maledition, prescription/prescrition, distincter/distinter, conjunction, conjunter.
+
+### Other verb suffixes (§82–87)
+
+| Suffix | Attaches to | Meaning / examples |
+|---|---|---|
+| `-ntie` (`-ientie` for -ir) | present theme, state/"static" verbs | tolerantie, provenientie, existentie |
+| `-nd` (`-iend` for -ir) | present theme | demonstrand, vendiend, leend [!5] |
+| `-ment` | present theme | fundament, experiment, movement. `-er` verbs with vowel-final root lose `e`: argument, complement |
+| `-abil`, `-ada` | root, `-ar` verbs | durabil, promenada |
+| `-ibil`, `-ida` | root, `-ir`/`-er` verbs | audibil, vomida, possibil, currida |
+| `-ach, -er, -ard, -on, -e, -uore, -age, -aci` | root | criticachar, lavera, furtard, spion, valore, reservuore, rafinage, vivaci |
+
+Zero derivation (§87): root + noun ending: li pense, li pensa (closer to the action), li vende, li crede, li response, li vise, li flut. Perfect theme ± ending as noun: li resultat, li extracte, li tribut; without ending as adjective: devot, apert, pervers.
+
+## 8. Adverbs (§88–98)
+
+- Adjectives qualify nouns; adverbs qualify other words. An adjective may serve as adverb if clear (§89): Il ha bon laborat.
+- Primary adverbs have no special ending (tre, sempre, deman). Derived: adjective + unstressed `-men` (naturalmen, respectosimen).
+- Prepositional phrases: ex memorie, in general, in fine, per hasard.
+- Comparison works as for adjectives.
+
+| Group | List |
+|---|---|
+| manner (how?) | qualmen, quam, talmen, tam, alquam (somehow), nequam (in no way), solmen, apen (barely), tot, totalmen, totmen, ne totmen, totmen ne, presc (almost), poc, poc a poc, mem (even), precipue, junt (together), anc (also), denove (again), tamen, malgré to, dunc |
+| quantity | quant, tant, sat, suficent, nequant, alquant, tre, tro (too), circa, mult, poc, un poc, quelcvez, multvez, sovente, plu, adplu, sempre, sempre plu, sempre plu mult, sempre plu mult ancor, min, plu o min, maxim, admaxim, minim, adminim, maxim possibil, minim possibil, maximal, minimal, proxim, ancor, plus, minus |
+| place | u (where), ci, ta, alcú, necú, partú, ucunc, supra, infra, circum, éxter, extra, intra, ínter, detra, levul, dextri, proxim, lontan, a ci, a ta, adavan, retro, up = adsupra, a bass, adinfra, de infra, préter. In combinations `a` becomes `ad` |
+| time | quande, unquande (ever), alquande, nequande, quandecunc, alor, tande, ínterim, nu (now), strax, subitmen, just, justmen, bentost, tost, tard, temporan, solmen, ne ante, sovente, sempre, ne plu, antey, poy, depoy, desde, in ante, ja, ancor, ne ancor, adplu, ulteriori, hodíe, ho-annu, ho-témpor, deman, posdeman, yer, anteyer, unvez, durante, finalmen, in fine |
+| yes/no/doubt | yes, no, ne, ne plu, si, ya, fórsan (perhaps), sin dúbite |
+
+## 9. Prepositions (§99–103)
+
+- Invariable; directly before the complement. Pronoun case: see §42.
+- Use each in its proper meaning. `ye` = indefinite relation when nothing fits; `a`, `de`, `in` are often usable as broad alternatives.
+- May be omitted before a direct object when clear (§101): Il intrat (in) li chambre; Il montat (sur) li monte; Yo memora (pri) li cose.
+
+| Prep | Meaning | Prep | Meaning |
+|---|---|---|---|
+| a (ad- in compounds) | to, at (time) | per | by, with (means) |
+| along | along | por | for, in order to |
+| ante | before (time, position), ago | pri | about |
+| apu | beside (touching/adjacent) | pro | for, due to, out of (cause) |
+| avan | in front of | pos | after |
+| caus | because of | préter | past, by |
+| che | at (someone's), among | proxim | close to |
+| circum | around | secun | according to |
+| cis | this side of | sin | without |
+| con | with | sub | under |
+| contra | against, in exchange for | súper | over, above (not touching) |
+| de | of, from, by | sur | on |
+| desde | since, for (duration), from | til | until, up to |
+| detra | behind | tra | through |
+| durante | during; durante que = while | trans | through, across |
+| ex | from, out of | ultra | besides |
+| extra | outside, without | vers | toward |
+| in | in | vice | instead of |
+| ínfra | under, below | vis a vis | facing |
+| inter | between, among | ye | unspecified |
+| intra | inside, within | malgré | in spite of |
+
+Compound phrases come from adverbs/adjectives (§103): in medie del, conform al, concernent.
+
+## 10. Conjunctions and interjections (§104–107)
+
+- Coordinating: e, e...e (both...and), o, o...o (either...or), ni, ni...ni, sive...sive (whether...or), ma (but), nam (for), tamen, ergo, dunc, plu...plu (the more...the more), nu, nu...nu (now...now).
+- Subordinating: que, si, quam, esque, ca (whether), quasi (as if), benque, etsí (although).
+- Compounds with que/quam: per que, por que, pro que, pos que, ante que, durante que, sam quam, desde que, sin que, tant que, suposit que, in condition que.
+- Interjections: any internationally understandable one. Halló! Holá! Hé! Huzza! Hurrá! Yuhé! Huhú! Hu! Ba! Ay! Uf! Via! Nu! Hopp! Hoppla! Ve! Ho ve! Sus! Psit! Pst! Shut! Sht! Crac! Paf! Plump! Hm! Hum! Fi! Other words too: Bon! Ad-avan! Retro! For! A-bass! Ad-up! Halt! Auxilie! Adío! Silentie! Corage! Bravo! Vi! Vive! Mey viver! Salve! Salute!
+
+## 11. Syntax (§108–117)
+
+- Default order (flexible): **subject – verb – direct object – indirect object**: Li patre da li libre al filio. Keep modifiers next to what they modify (§109).
+- Adjective next to its noun: usually before if short or characteristic, after if long or complementary (§110).
+- `ne, tre, tro, solmen, anc` go immediately before the word they affect (in compound verbs usually the auxiliary). Other adverbs go before or after (§111). Position changes meaning: Anc yo ama vos (I too love you) vs solmen vos (only you).
+- Auxiliaries (also dever, posser, voler) precede the participle or infinitive, separated only by related adverbs (§112).
+- Negatives give a positive sense only if not immediately before each other; double negation is allowed, not recommended (§113).
+- Subordinate clauses use the same word order and the indicative (§114). Conditions always use `si`. Indirect questions use `ca` (often `esque`). Optative allowed: Il mey venir. An infinitive may replace a clause: Yo crede que yo ha videt le = Yo crede har videt le = Yo crede vider le (perfect vs present nuance as translated).
+- Object pronouns (§115): accusative directly after the verb; dative directly before the verb or after the accusative, with or without `a`: Yo te dat it = Yo dat it te = Yo dat it a te = A te yo dat it.
+- Questions (§116): `esque` or an interrogative word; subject may follow the verb or auxiliary: Ha vu comprendet me? Qui tu vide? Qui vide te?
+- Prefer direct transitive use; a preposition is always permitted (§117). Impersonal `it` may be omitted if clear.
+
+## 12. Punctuation (§118–123)
+
+- Use punctuation to show pauses and aid understanding. `.` = large stop; `;` = medium (joined thoughts); `,` = small.
+- Restrictive clauses take no comma; descriptive clauses take one (§121).
+- A written accent can mark emphasis (§122).
+- Other marks used as internationally: : ... ( ) [ ] { } - — " " ! ? ' [!6]
+
+## 13. Word formation (§124–143)
+
+Methods: endings (section 2), prefixes, suffixes, compounding.
+
+### Prefixes (§127–130)
+
+- A prefix may drop or assimilate its final consonant; resulting doubles reduce to single (not after `ín-`); other spellings allowed: ad+tracter→atracter, con+laborar→colaborar, con+operativ→cooperativ, dis+fuser→difuser, ex+migrar→emigrar, ín+legal→illegal.
+
+| Prefix | Meaning: example |
+|---|---|
+| bel- | in-law: belfratre |
+| des- | cessation, opposite: desabonnar, desavantage |
+| dis- | separation: dismembrar, dissemar |
+| ex- | former: expresidente |
+| ho- | this (time): hodíe, hosemane |
+| ín- | not (adjectives): ínvisibil. Differs from unstressed in- "into": inpaccar |
+| mi- | half: midí, minocte, mifratre |
+| mis- | wrongly: miscomprender |
+| non- | not (nouns): nonsens |
+| per- | through, to the end: perforar |
+| pre- | before: previder |
+| pro- | forward, out: producter |
+| re- | again, back: revider |
+| step- | step-relative: stepmatre |
+
+- Prepositions, adverbs and verb presents also act as prefixes: adaptar, antedatar, contrasignar, excluder, transportar, vicepresidente, parapluvie, portamoné, tirabuton.
+- Greek: decametre, hectolitre, hemisfere, hipermodern, kilometre, monoplan, panslavisme, pseudocrist, telefonar.
+
+### Suffixes (§131–142)
+
+Added to the root, possibly with linking vowel/consonant; several may stack. Repeated sounds may contract: mineralogie, popularisar, pacifisme, infanterist, ambitiosi, religiosi, identitá, nutresse, mumificar.
+
+**Evaluative:** -ett (diminutive, frequentative: filietto, volettar) · -illio/-innia (endearing: fratrillio, matrinnia) · -issim (superlative) · -ach (pejorative: cavallacho)
+
+**Verb-forming:** New verbs take `-ar`. Bare `-ar` on a: thing → provide with (armar); tool → use (martellar); organic product → secrete (lactar); being → act as (dominar); adjective/participle → make so (siccar, plenar). Also -isar (act as, -ize: idealisar) · -ificar (make: simplificar; also adjectives pacific, magnific) · -ijar (become: rubijar) · -ear (ongoing back-and-forth: flammear, undear)
+
+**Verbal nouns:** -ion (action, result, place), -or (agent), -ura (concrete action/result) on perfect theme · -ment (action/result/means) on present theme · -ada/-ida (continuing action) on root · -ie (continuing state) on participle
+
+**Persons:**
+| Suffix | Meaning: example |
+|---|---|
+| -er | by profession: molinero, librero |
+| -ist | adherent, occupied with: socialist, telegrafista |
+| -or | agent |
+| -ari- | defined by external trait/function: millionario, bibliotecario |
+| -on | by inner trait: dormon, pedon |
+| -ard | bad trait: falsard, mentard |
+| -astr- | second-rate (source says "internal value"): medicastro, poetastra [!7] |
+| -es | inhabitant, also adjective: francese/-o/-a/-i |
+| -essa | woman of rank/function: princessa, actressa |
+| -ell | young animal: agnell, leonello |
+
+**Abstract/quality:** -ie (state: maladie) · -itá, `-etá` after i (quality: yunitá, proprietá) · -ore (state from verbs: amore; measure from adjectives: longore) · -esse (marked quality: grandesse)
+
+**Place and collective:**
+| Suffix | Meaning: example |
+|---|---|
+| -ia | land, place: Germania, dormitoria |
+| -eríe | trade and products; manner: potteríe, bigotteríe |
+| -ería | trade premises: librería |
+| -iera | large place containing: torfiera, rosiera |
+| -iere | container: tabaciere |
+| -iero | carrier: candeliero, pomiero |
+| -atu | institution, status, office, its domain: proletariatu, califatu |
+| -uore | place/utensil for: lavuore, tiruore |
+| -ade | multitude, series, content: colonade, boccade |
+| -allia | disorderly or contemptuous collective: ferrallia |
+| -age | ordered collective: foliage; (from verbs) activity, result, place, time, cost: rafinage |
+| -arium | scholarly collection: herbarium |
+| -ité, `-eté` after i | totality: homanité, societé |
+| -un | single unit: grelun, sablun |
+
+**Adjectival:**
+| Suffix | Meaning: example |
+|---|---|
+| -al | relating to: musical, central |
+| -ic | being so: metallic. Greek -ma adds t (problematic); -se (and x) mutes s to t (hipnotic, sintactic). -ica = science/art, -ico = practitioner: fisic, fisica, fisico |
+| -an | pertaining to: american, homan |
+| -at | provided with (from nouns): barbat |
+| -ut | very rich in: barbut |
+| -osi | rich in: famosi |
+| -aci | inclined to: tenaci |
+| -ari | conforming to: regulari |
+| -atri | similar to: verdatri |
+| -esc | in the manner of: infantesc |
+| -in | made of, descended from: argentin |
+| -iv (perfect theme) | acting, able: decorativ |
+| -ori (perfect theme) | serving to (adjective of -or): obligatori |
+| -ibil / -abil | can be done (transitive) / can do (intransitive): audibil, combustibil |
+| -nd | to be done: leend, dividend |
+
+**Greco-Latin:** ab- (away) · anti- · arch(i)- (highest) · auto- (self) · pseudo- (false) · -isme (doctrine) · -oid (similar)
+
+**Non-productive** (only explain existing words): -id, -ore: frig- → frigid, frigore; valid, valore; rigid, rigore, rigiditá, rigorosí, rigorositá.
+
+### Compounds (§143)
+
+Modifier first, head last, hyphen optional (recommended for new words): scri-table, vent-moline, postcarte. Established international compounds often link with `o`/`i`: ferrovia, agricultura, aeroplan. Where clearer, use an adjective or prepositional phrase: animale domestic, premie de assecurantie.
+
+## 14. Parallel examples
+
+| IE | English |
+|---|---|
+| Li pom es un fructe. | The apple is a fruit. |
+| Noi manja du bon fructes. | We eat two good fruits. |
+| On manja li mult bon fructes. | One eats the best fruits. |
+| Yo prefere li dulcis. | I prefer the sweet ones. |
+| A mi patre yo di “tu”. | To my father I say "tu". |
+| Yo da li pir a te. | I give the pear to you. |
+| Li pir es de me. | The pear is mine. |
+| Ella es li sestra del filio. | She is the son's sister. |
+| Il lava se. / Il lava le. | He washes himself. / He washes him. |
+| Vu da vor fructes a les. | You give your fruits to them. |
+| Mi pom es plu grand quam su prunes, ma it es min grand quam tui pir. | My apple is larger than his plums but smaller than your pear. |
+| Li maxim grand de vor fructes es tui pir, li minim grand su cereses. | The largest of your fruits is your pear, the smallest his cherries. |
+| Nor fructes es tam bell quam li lores. | Our fruits are as beautiful as theirs. |
+| Lu maxim bell es li bellissim composition del colores. | The most beautiful thing is the lovely composition of colours. |
+| Ti-ci cereses es rubi, tis-ta es nigri. | These cherries are red, those are black. |
+| Quel filia? Li filia del vicino. | Which daughter? The neighbour's daughter. |
+| Quo li filia vole? | What does the daughter want? |
+| Ella aporta fructes por li infantes queles ama les. | She brings fruit for the children who love them. |
+| Yo ne save quo far, nam omnes ama les. | I don't know what to do, because everyone loves them. |
+| Tis qui ha laborat maxim mult, recive li maxim grand fructes. | Those who worked most receive the largest fruits. |
+| Yo arivat per li tren de Paris, u yo hat laborat antey. | I arrived by train from Paris, where I had worked before. |
+| Deman yo va departer per auto pos har finit mi labor. | Tomorrow I will leave by car after finishing my work. |
+| Yo vell restar plu long, ma on telegrafat me: Veni tam bentost quam possibil! | I would stay longer, but I was telegraphed: Come as soon as possible! |
+| Li altri labores queles yo ancor vell har devet far, yo va dever far plu tard; ples excusar to. | The other work I would still have had to do, I will have to do later; please excuse that. |
+| Quande yo fa bon mi labores, yo es estimat e yo va esser bon payat. | When I do my work well, I am appreciated and will be well paid. |
+| Il da ne li fructe, ma li libre. | He gives not the fruit but the book. |
+| Ne il da li libre, ma ella. | It is not he who gives the book, but she. |
+| Esque vu hat comprendet me? | Had you understood me? |
+| Quant persones tu crede vider? | How many people do you think you see? |
+| Ella questionat, proquo yo es tam felici. | She asked why I am so happy. |
+| Si yo vell esser malad, yo vell restar in hem. | If I were sick, I would stay home. |
+| Yo ne save, ca yo comprende vos corect. | I don't know if I understand you correctly. |
+| Ca il veni o ne, noi va comensar. | We will start whether he comes or not. |
+
+## Source problems
+
+Kept visible rather than silently corrected. Check these against a better source.
+1. §18 glosses `alt` (tall) as "old".
+2. §56 spacing is inconsistent: `centdu` vs `cent un`, `centdeci` vs `cent deciun`, and `niantnin` is a typo for `ninantnin`.
+3. The large-number passage is garbled; the powers of ten above are a reconstruction from the long scale.
+4. In §80's example list, some forms (garnitura, structura, scritura, tonsura, revisor, revisori, precursor, cursori) evidently come from other verbs than the row's. `explos(ion)` is missing its ending in the source.
+5. §83 gives `vendiend`, though `vender` would be expected to give `vendend`.
+6. §123 says ! and ? "are only found at the beginning of the phrase, not at the beginning as well"; probably "at the end, not at the beginning".
+7. §137 "people with internal value" is probably "with little worth".
+8. §14 and earlier sections (pronunciation, spelling) are not in the file, though §10 and §13 are referenced.
+9. Sections 34–35, 50–55, 94–97 and others give examples only in English, so no Interlingue example could be kept. Those English-only sentences are omitted.
+10. §80 writes `adherer - adhed - adhes`; the stem should read `adher`. §137–140 are numbered out of order.
